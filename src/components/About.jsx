@@ -46,6 +46,21 @@ export default function About() {
                     <span>{item.period}</span>
                     {item.detail && <span className="text-teal-400">{item.detail}</span>}
                   </p>
+                  {item.modules && (
+                    <>
+                      <p className="mt-4 mb-2 text-sm font-medium text-slate-300">Key Modules</p>
+                      <ul className="flex flex-wrap gap-1.5">
+                        {item.modules.map((module) => (
+                          <li
+                            key={module}
+                            className="rounded-full bg-slate-800 px-2.5 py-0.5 text-xs text-slate-400"
+                          >
+                            {module}
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
                 </li>
               ))}
             </ol>

@@ -4,12 +4,12 @@
 export const profile = {
   name: 'Pavani Nisansala',
   initials: 'PN',
-  title: 'Management Information Systems Undergraduate',
+  title: 'Management Information Systems Graduate',
   tagline:
     'Bridging business and technology: quality assurance, systems analysis, development and data',
   focusAreas: ['QA & Testing', 'Business Analysis', 'Development', 'Data & BI', 'UI/UX'],
   location: 'Sri Lanka',
-  availability: 'Available for full-time roles on weekdays',
+  availability: 'Available for full-time roles',
   photo: '/profile.jpg',
   cvUrl: '/Pavani-Nisansala-CV.pdf',
   cvAvailable: false, // set to true once the CV file is in /public
@@ -33,9 +33,9 @@ export const navLinks = [
 
 export const about = {
   paragraphs: [
-    'Final-year BSc Management Information Systems undergraduate at NSBM Green University (GPA 3.52/4.00) with 7+ months of industry experience at a software company.',
+    'BSc (Special) in Management Information Systems graduate from NSBM Green University, awarded a Second Class Upper Division (GPA 3.41/4.00), with 7+ months of industry experience at a software company.',
     'I enjoy working where business needs meet technology: understanding requirements, making sure systems work as expected, building solutions and turning data into insights.',
-    'Lectures are on weekends, so I am fully available for full-time work on weekdays.',
+    'I am now available for full-time roles in quality assurance, business and systems analysis, development and data.',
   ],
   softSkills: [
     'Attention to Detail',
@@ -50,10 +50,24 @@ export const about = {
 
 export const education = [
   {
-    degree: 'BSc Management Information Systems (Final Year)',
+    degree: 'BSc (Special) in Management Information Systems',
     institution: 'NSBM Green University',
-    period: '2022 – Present',
-    detail: 'GPA 3.52/4.00',
+    period: '2022 – 2026',
+    detail: 'Second Class Upper Division · GPA 3.41/4.00',
+    modules: [
+      'Software Quality Assurance',
+      'Systems Analysis and Design',
+      'Business Process Management',
+      'Enterprise Systems',
+      'Database Management Systems',
+      'Data Warehousing and Data Mining',
+      'Business Analytics',
+      'Web Based Application Development',
+      'Mobile Application Development',
+      'Human Computer Interaction',
+      'IT Project Management',
+      'Enterprise Architecture',
+    ],
   },
   {
     degree: 'G.C.E. Advanced Level',
@@ -122,7 +136,7 @@ export const featuredProject = {
   title: 'CarePiyasa',
   subtitle: 'Connecting civil marriage registration to preconception health care in Sri Lanka',
   status: 'Completed',
-  context: 'Final-year research project – Design Science Research in the Bulathsinhala MOH area',
+  context: 'MIS Honours Award Project – Design Science Research in the Bulathsinhala MOH area',
   overview:
     'In Sri Lanka, preconception care depends on a Public Health Midwife discovering each new marriage herself, because marriage registration sends no notification to the health service. I researched where this process fails and designed, built and evaluated CarePiyasa, a trilingual web system that routes newly married couples from marriage registration to the responsible midwife.',
   stats: [
@@ -231,7 +245,7 @@ export const projects = [
     title: 'CarePiyasa',
     categories: ['Research', 'Development', 'QA & Testing'],
     description:
-      'Trilingual web system that routes newly married couples from civil marriage registration to the responsible Public Health Midwife. Final-year Design Science Research project.',
+      'Trilingual web system that routes newly married couples from civil marriage registration to the responsible Public Health Midwife. MIS Honours Award Project (Design Science Research).',
     tags: ['React', 'Firebase', 'Design Science Research', 'Usability Testing'],
     caseStudy: true,
   },
@@ -314,7 +328,6 @@ export const skillGroups = [
 ]
 
 export const certifications = [
-  { name: 'ISTQB Foundation Level', date: 'In Progress', inProgress: true },
   { name: 'Get Started with Jira', issuer: 'Coursera Project Network', date: '2025' },
   { name: 'Database Management', issuer: 'LK Domain Registry', date: '2025' },
   { name: 'Programming Fundamentals using Python', issuer: 'LK Domain Registry', date: '2024' },

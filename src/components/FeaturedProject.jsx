@@ -68,7 +68,7 @@ export default function FeaturedProject() {
         <p className="mt-1 text-sm text-slate-500">{project.context}</p>
         <p className="mt-5 max-w-3xl text-slate-400">{project.overview}</p>
 
-        <ul aria-label="Project highlights" className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <ul aria-label="Project highlights" className="mt-8 grid max-w-xl grid-cols-2 gap-3">
           {project.stats.map((stat) => (
             <li key={stat.label} className="rounded-xl border border-slate-800 bg-slate-950/60 p-4">
               <p className="text-2xl font-bold text-teal-400">{stat.value}</p>

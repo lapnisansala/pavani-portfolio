@@ -10,7 +10,7 @@ export const profile = {
   focusAreas: ['QA & Testing', 'Business Analysis', 'Development', 'Data & BI', 'UI/UX'],
   location: 'Sri Lanka',
   availability: 'Available for full-time roles',
-  photo: '/profile.jpg',
+  photo: '/profile.jpeg',
   cvUrl: '/Pavani-Nisansala-CV.pdf',
   cvAvailable: false, // set to true once the CV file is in /public
 }
@@ -140,11 +140,8 @@ export const featuredProject = {
   overview:
     'In Sri Lanka, preconception care depends on a Public Health Midwife discovering each new marriage herself, because marriage registration sends no notification to the health service. I researched where this process fails and designed, built and evaluated CarePiyasa, a trilingual web system that routes newly married couples from marriage registration to the responsible midwife.',
   stats: [
-    { value: '35', label: 'couples surveyed' },
     { value: '4', label: 'user roles' },
     { value: '3', label: 'languages', note: 'Sinhala, Tamil, English' },
-    { value: '0.86s', label: 'average routing time' },
-    { value: '1.64 / 7', label: 'usability score', note: '1 = best' },
   ],
   links: {
     demo: '',

@@ -68,7 +68,7 @@ export default function Hero() {
                 src={profile.photo}
                 alt={`Portrait of ${profile.name}`}
                 onError={() => setPhotoFailed(true)}
-                className="h-full w-full object-cover"
+                className="h-full w-full origin-[47%_25%] scale-150 object-cover"
               />
             )}
           </div>
